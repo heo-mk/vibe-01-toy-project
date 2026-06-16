@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-board-bg: #0f172a;
+  --color-column-bg: #1e293b;
+  --color-card-bg: #334155;
+  --color-card-hover: #475569;
+}
+
+body {
+  @apply bg-board-bg text-slate-100 min-h-screen overflow-x-hidden;
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+}
+
+/* Custom Scrollbar for columns */
+.column-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.column-scroll::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.column-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.column-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
